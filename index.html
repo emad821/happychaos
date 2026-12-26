@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Chaos: party games for one phone</title>
+<meta name="description" content="Happy Chaos is five party games on one phone: Headbands, Truth or Dare, Mr White, Charades and Would You Rather, with Family, Teen and Adult modes. Coming soon to iPhone and iPad.">
+<meta name="theme-color" content="#FFF8EE">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:url" content="https://emadgames.github.io/happychaos/">
+<meta property="og:image" content="https://emadgames.github.io/happychaos/assets/img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Happy Chaos">
+<meta property="og:title" content="Happy Chaos: party games for one phone">
+<meta property="og:description" content="Five party games on one phone. Saturday?">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five game cards fanned round a bottle, and a dealt dare: pretend to be a stapler with very strong opinions.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=nunito:600,800,900&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/cards.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the games</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/app-icon.webp" alt="" width="46" height="46"><span>Happy Chaos</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="games/">How to play</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__head">
+        <p class="soon">Coming soon to iPhone &amp; iPad</p>
+        <h1 class="hero__title" id="hero-title">Hand someone your phone.</h1>
+        <p class="hero__lede">Five party games and nearly 26,000 cards on one phone, with Family, Teen and Adult modes. No Wi-Fi, no sign-up, no ads.</p>
+      </div>
+
+      <div class="table" data-table>
+        <ul class="fan" aria-label="Pick a game to deal from">
+          <li><button class="fan__card" type="button" data-pick="0" aria-label="Deal a Headbands card"><span class="fan__name">Headbands</span><img src="assets/img/art-headbands.webp" alt="" width="560" height="372"></button></li>
+          <li><button class="fan__card is-picked" type="button" data-pick="1" aria-label="Deal a Truth or Dare card"><span class="fan__name">Truth or Dare</span><img src="assets/img/art-truth-or-dare.webp" alt="" width="560" height="468"></button></li>
+          <li><button class="fan__card" type="button" data-pick="2" aria-label="Deal a Mr White card"><span class="fan__name">Mr White</span><img src="assets/img/art-mr-white.webp" alt="" width="528" height="560"></button></li>
+          <li><button class="fan__card" type="button" data-pick="3" aria-label="Deal a Charades card"><span class="fan__name">Charades</span><img src="assets/img/art-charades.webp" alt="" width="560" height="498"></button></li>
+          <li><button class="fan__card" type="button" data-pick="4" aria-label="Deal a Would You Rather card"><span class="fan__name">Would You Rather</span><img src="assets/img/art-would-you-rather.webp" alt="" width="560" height="454"></button></li>
+        </ul>
+        <button class="bottle" type="button" data-spin aria-label="Spin the bottle"><span class="bottle__spin" style="--rot: -28deg"><img src="assets/img/bottle.webp" alt="" width="188" height="520"></span></button>
+        <div class="deal is-up" data-deal>
+          <div class="deal__inner">
+            <div class="deal__face deal__back" aria-hidden="true"><span>?</span></div>
+            <div class="deal__face deal__front">
+              <p class="deal__label"><span data-deal-game>Truth or Dare</span><span data-deal-kind>Dare</span></p>
+              <p class="deal__text" data-deal-text>Read a grocery list aloud as if it were a love poem.</p>
+              <div class="deal__actions">
+                <button class="deal__btn" type="button" data-play><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5L7 4.5Z" fill="currentColor"/></svg>Play it</button>
+                <button class="deal__btn" type="button" data-send><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 20 4l-5 16-3.4-6.6L4 12.5Z" fill="currentColor"/></svg>Send this one</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-deal-live></p>
+      </div>
+
+      <div class="hero__side">
+        <p class="hero__hint" data-hint>Psst: tap a game card to pick it yourself.</p>
+        <div class="hero__actions">
+          <button class="slab slab--lime slab--lg" type="button" data-spin>Spin the bottle</button>
+          <div class="notify"><a class="slab slab--ink slab--lg" href="mailto:emad414060@gmail.com?subject=Tell%20me%20when%20Happy%20Chaos%20is%20out&amp;body=Hi!%20Please%20email%20me%20when%20Happy%20Chaos%20is%20on%20the%20App%20Store.">Email me on launch day</a><small>Opens your email</small></div>
+          <button class="slab slab--paper slab--lg hero__share" type="button" data-share>Send to the group chat</button>
+        </div>
+        <p class="hero__fine">For ages 13 and up. Free to play, with an optional Plus.</p>
+        <p class="share-note" data-share-note aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro" aria-labelledby="games-title">
+    <div class="wrap intro__grid">
+      <div>
+        <h2 id="games-title">Which one are you playing first?</h2>
+        <p>Every card on this page is a real one from the app. Go on, play a few.</p>
+      </div>
+      <ul class="jumps" aria-label="Jump to a game">
+        <li><a class="jumps--cyan" href="#play-headbands">Headbands</a></li>
+        <li><a class="jumps--orange" href="#play-tod">Truth or Dare</a></li>
+        <li><a class="jumps--violet" href="#play-mrwhite">Mr White</a></li>
+        <li><a class="jumps--lime" href="#play-charades">Charades</a></li>
+        <li><a class="jumps--pink" href="#play-wyr">Would You Rather</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="play-headbands" aria-labelledby="hb-title">
+    <img class="band__art" src="assets/img/art-headbands.webp" alt="" width="560" height="372" loading="lazy">
+    <div class="wrap">
+      <h3 class="tab" id="hb-title">Headbands</h3>
+      <p class="game__lead">Everyone in the room can read the word on your forehead except you, and their clues are not as helpful as they think.</p>
+      <div class="hb" data-hb>
+        <div class="hb__phone">
+          <div class="hb__screen">
+            <div class="hb__top">
+              <span class="hb__x" aria-hidden="true">&times;</span>
+              <span class="hb__title"><b>Headbands</b><small data-hb-score>0 right, 0 passed</small></span>
+              <span class="hb__timer" data-hb-timer role="timer" aria-label="Time left">1:00</span>
+            </div>
+            <div class="hb__row">
+              <button class="hb__side hb__pass" type="button" data-hb-pass><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v12l8-6-8-6Zm9 0v12l8-6-8-6Z" fill="currentColor"/></svg>Pass</button>
+              <div class="hb__card" aria-live="polite"><small>Guess this</small><strong data-hb-word>Giraffe</strong></div>
+              <button class="hb__side hb__got" type="button" data-hb-got><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.5 12.5 4.6 4.6L19.5 6.8" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Got it!</button>
+            </div>
+            <div class="hb__flash" aria-hidden="true"></div>
+            <div class="hb__over" data-hb-over>
+              <b data-hb-result>Time!</b>
+              <p>Pass the phone. Next forehead, please.</p>
+              <button class="slab slab--cyan slab--sm" type="button" data-hb-again>Play again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="band__foot">In the app you hold it to your forehead and tilt: down for Got it, up to pass. Here, tap.</p>
+    </div>
+  </section>
+
+  <div class="wrap pair">
+    <article class="half half--tod" id="play-tod" aria-labelledby="tod-title">
+      <h3 class="tab" id="tod-title">Truth or Dare</h3>
+      <p class="game__lead">“What would your autobiography be called if a raccoon wrote it?” is a real card. There are ten decks like it.</p>
+      <div class="screen tod" data-tod>
+        <fieldset class="crowd">
+          <legend>Who's playing?</legend>
+          <label><input type="radio" name="crowd" value="family"><span>Family</span></label>
+          <label><input type="radio" name="crowd" value="teens" checked><span>Teens</span></label>
+          <label><input type="radio" name="crowd" value="adults"><span>Adults</span></label>
+        </fieldset>
+        <div class="tod__choices">
+          <button class="tile" type="button" data-tod="truth"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18v-4.6c0-5 2.5-7.9 6.3-8.7l.8 2.3c-2.1.8-3 2.4-3.1 4h2.8V18H3.5Zm10 0v-4.6c0-5 2.5-7.9 6.3-8.7l.8 2.3c-2.1.8-3 2.4-3.1 4h2.8V18h-6.8Z" fill="currentColor"/></svg>Truth</b></button>
+          <button class="tile tile--orange" type="button" data-tod="dare"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 2 4 14.2h6.6L9.4 22 20 9.6h-6.7L13.6 2Z" fill="currentColor"/></svg>Dare</b></button>
+        </div>
+        <div class="tod__card" data-tod-card data-kind="dare" aria-live="polite">
+          <small data-tod-label>Your dare</small>
+          <p data-tod-text>Hold a press conference as the last cookie in the jar.</p>
+        </div>
+        <p class="tod__note">Don't fancy it? Pass, no explanation needed.</p>
+      </div>
+      <img class="half__art" src="assets/img/art-truth-or-dare.webp" alt="" width="560" height="468" loading="lazy">
+    </article>
+
+    <article class="half half--wyr" id="play-wyr" aria-labelledby="wyr-title">
+      <h3 class="tab" id="wyr-title">Would You Rather</h3>
+      <p class="game__lead">Tap your side and see how the house reckons everyone else splits. Or pass the phone round and vote in secret.</p>
+      <div class="screen wyr" data-wyr>
+        <div class="wyr__opts">
+          <button class="wyr__opt" type="button" data-wyr-opt="0" aria-pressed="false"><span class="wyr__mine">Your pick</span><span class="wyr__text" data-wyr-text>Always be slightly cold</span><span class="wyr__pct" data-wyr-pct></span></button>
+          <span class="wyr__or" aria-hidden="true">or</span>
+          <button class="wyr__opt wyr__opt--b" type="button" data-wyr-opt="1" aria-pressed="false"><span class="wyr__mine">Your pick</span><span class="wyr__text" data-wyr-text>Always slightly need to pee</span><span class="wyr__pct" data-wyr-pct></span></button>
+        </div>
+        <div class="wyr__foot">
+          <p class="wyr__note">The split is the app's house guess. The app has no servers, so it can't count real votes.</p>
+          <button class="slab slab--paper slab--sm" type="button" data-wyr-next>Next question</button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-wyr-live></p>
+      </div>
+      <img class="half__art" src="assets/img/art-would-you-rather.webp" alt="" width="560" height="454" loading="lazy">
+    </article>
+  </div>
+
+  <section class="stage" id="play-mrwhite" aria-labelledby="mw-title">
+    <img class="stage__art" src="assets/img/mr-white-hat.webp" alt="" width="231" height="262" loading="lazy">
+    <div class="wrap">
+      <h3 class="tab" id="mw-title">Mr White</h3>
+      <p class="game__lead">Six cards. Five say the same secret word. The sixth says you're Mr White, so start bluffing.</p>
+      <ul class="peeks" data-mw6>
+        <li><button class="peek" type="button" data-peek="0"><span class="peek__name">Maya</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-maya.webp" alt="" width="240" height="193"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+        <li><button class="peek" type="button" data-peek="1"><span class="peek__name">Leo</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-leo.webp" alt="" width="224" height="182"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+        <li><button class="peek" type="button" data-peek="2"><span class="peek__name">Aisha</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-aisha.webp" alt="" width="240" height="165"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+        <li><button class="peek" type="button" data-peek="3"><span class="peek__name">Kenji</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-kenji.webp" alt="" width="225" height="180"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+        <li><button class="peek" type="button" data-peek="4"><span class="peek__name">Sofia</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-sofia.webp" alt="" width="202" height="197"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+        <li><button class="peek" type="button" data-peek="5"><span class="peek__name">Sam</span><span class="peek__front" aria-hidden="true"><img src="assets/img/face-sam.webp" alt="" width="225" height="188"><span class="peek__card">Hold to peek</span></span><span class="peek__back"><small>Secret word</small><strong>Volcano</strong></span></button></li>
+      </ul>
+      <div class="stage__actions">
+        <p>Press and hold a card to peek, and let go before anyone sees. One of these six is Mr White.</p>
+        <button class="slab slab--paper slab--sm" type="button" data-mw6-new>Deal a new round</button>
+      </div>
+      <p class="visually-hidden" aria-live="polite" data-mw6-live></p>
+
+      <h4 class="stage__sub">How one round went down in the app</h4>
+      <ol class="moments">
+        <li><img src="assets/img/moment-pass.webp" alt="App screen: Pass the phone to Maya. Nobody else should look." width="560" height="700" loading="lazy"><p>First the phone goes round, and everyone peeks alone.</p></li>
+        <li><img src="assets/img/moment-kenji.webp" alt="App screen: Kenji in Mr White's black hat, smirking, while Leo holds up the word Volcano." width="560" height="700" loading="lazy"><p>It was Kenji. Of course it was Kenji.</p></li>
+        <li><img src="assets/img/moment-slipped.webp" alt="App screen: Mr White slipped away! Kenji was Mr White. The secret word was Volcano." width="560" height="700" loading="lazy"><p>Nobody caught him in time, so Mr White takes the round.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <article class="charades" id="play-charades" aria-labelledby="ch-title">
+      <div class="charades__copy">
+        <h3 class="tab" id="ch-title">Charades</h3>
+        <p class="game__lead">No talking, no pointing at the TV. Somewhere around round three, your quietest friend turns into a penguin.</p>
+        <p class="game__body">The balloon is the timer, drawn the way the app draws it. It keeps getting bigger, and so does the panic.</p>
+      </div>
+      <div class="ch screen" data-ch>
+        <div class="ch__sky">
+          <img class="ch__balloon" data-ch-balloon src="assets/img/balloon.webp" alt="" width="245" height="297">
+        </div>
+        <div class="ch__card">
+          <small>You act</small>
+          <p data-ch-word aria-live="polite">Looking everywhere for the phone in your hand</p>
+          <div class="ch__time" data-ch-time>Pop! Time's up.</div>
+        </div>
+        <div class="ch__actions">
+          <button class="slab slab--paper" type="button" data-ch-skip><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v12l8-6-8-6Zm9 0v12l8-6-8-6Z" fill="currentColor"/></svg>Skip</button>
+          <button class="slab slab--yellow" type="button" data-ch-nailed><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z" fill="currentColor"/></svg>Nailed it!</button>
+        </div>
+      </div>
+      <img class="charades__art" src="assets/img/art-charades.webp" alt="" width="560" height="498" loading="lazy">
+    </article>
+  </div>
+
+  <section class="where" aria-labelledby="where-title" data-where>
+    <div class="wrap">
+      <h2 class="where__title" id="where-title">We're playing in <span class="where__the" data-the hidden>the</span>
+        <span class="where__pick"><label class="visually-hidden" for="country">Country</label><select id="country" data-country><option value="">a mixed group</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </h2>
+      <p class="where__note" data-country-note>Universal cards stick to things known everywhere. Three real ones:</p>
+      <ul class="where__cards" data-country-words aria-live="polite">
+        <li><small>Guess this</small><strong>Pizza</strong></li>
+        <li><small>Guess this</small><strong>Giraffe</strong></li>
+        <li><small>Guess this</small><strong>Birthday cake</strong></li>
+      </ul>
+      <p class="where__fine">Pick from 74 countries, or Universal for mixed groups. The app is in 53 languages: English lists every country, and each other language lists its own.</p>
+    </div>
+  </section>
+
+  <section class="countdowns" aria-labelledby="cd-title">
+    <div class="wrap">
+      <h2 id="cd-title">Every round starts with a small disaster</h2>
+      <p class="countdowns__lede">Fifteen animated countdowns in all. A random one plays before each game, and never the same one twice in a row.</p>
+      <ul class="clips" data-clips>
+        <li><button class="clip" type="button" aria-label="Pause the Popcorn Lid countdown"><video data-offset="0" src="assets/video/cd-popcorn.mp4" poster="assets/img/poster-popcorn.webp" muted loop playsinline preload="none" width="480" height="1044"></video></button><p>Popcorn Lid</p></li>
+        <li><button class="clip" type="button" aria-label="Pause the Jetpack countdown"><video data-offset="2.6" src="assets/video/cd-jetpack.mp4" poster="assets/img/poster-jetpack.webp" muted loop playsinline preload="none" width="480" height="1044"></video></button><p>Jetpack</p></li>
+        <li><button class="clip" type="button" aria-label="Pause the Water-Slide Skip countdown"><video data-offset="0.9" src="assets/video/cd-waterslide.mp4" poster="assets/img/poster-waterslide.webp" muted loop playsinline preload="none" width="480" height="1044"></video></button><p>Water-Slide Skip</p></li>
+        <li><button class="clip" type="button" aria-label="Pause the Bungee countdown"><video data-offset="1.8" src="assets/video/cd-bungee.mp4" poster="assets/img/poster-bungee.webp" muted loop playsinline preload="none" width="480" height="1044"></video></button><p>Bungee</p></li>
+      </ul>
+      <div class="start">
+        <button class="start__btn" type="button" data-start><span>START</span></button>
+        <p>Press it for a random one, full screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" id="soon" aria-labelledby="close-title">
+    <div class="wrap closing__grid">
+      <div>
+        <h2 id="close-title">Coming soon to iPhone and iPad</h2>
+        <p class="closing__text">Happy Chaos isn't on the App Store yet. Get one email the day it lands, or send this page to the group chat so everyone's ready by Saturday. Free to play, with an optional Plus.</p>
+      </div>
+      <div class="closing__actions">
+        <div class="notify"><a class="slab slab--lime slab--lg" href="mailto:emad414060@gmail.com?subject=Tell%20me%20when%20Happy%20Chaos%20is%20out&amp;body=Hi!%20Please%20email%20me%20when%20Happy%20Chaos%20is%20on%20the%20App%20Store.">Email me on launch day</a><small>Opens your email</small></div>
+        <button class="slab slab--paper slab--lg" type="button" data-share>Send to the group chat</button>
+        <p class="share-note" data-share-note aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="show" data-show hidden>
+  <div class="show__box" role="dialog" aria-modal="true" aria-label="Countdown">
+    <video class="show__video" data-show-video muted playsinline width="480" height="1044"></video>
+    <div class="show__after" data-show-after hidden>
+      <p class="show__big">Coming soon to the App Store</p>
+      <p>Until then, get the group ready.</p>
+      <div class="show__actions">
+        <button class="slab slab--lime slab--lg" type="button" data-share>Send to the group chat</button>
+        <a class="slab slab--paper slab--lg" href="mailto:emad414060@gmail.com?subject=Tell%20me%20when%20Happy%20Chaos%20is%20out&amp;body=Hi!%20Please%20email%20me%20when%20Happy%20Chaos%20is%20on%20the%20App%20Store.">Email me on launch day</a>
+      </div>
+      <p class="share-note" data-share-note aria-live="polite"></p>
+    </div>
+    <button class="show__close" type="button" data-show-close aria-label="Close">&times;</button>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a class="brand" href="./"><img src="assets/img/app-icon.webp" alt="" width="46" height="46"><span>Happy Chaos</span></a>
+      <p class="foot__maker">Made by Emad, an independent developer.</p>
+      <p class="foot__tag">Coming soon to iPhone and iPad.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="games/">How to play</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+    </nav>
+    <p class="foot__small">This site uses no cookies, analytics or trackers, and the app has no servers of its own.</p>
+    <p class="foot__small">&copy; 2026 Emad. Apple, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

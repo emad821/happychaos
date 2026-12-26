@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+  /* GitHub Pages shows this page at whatever missing address was typed, so
+     point every relative link at the site's root folder first. */
+  (function () {
+    if (location.protocol === 'file:') return;
+    var root = '/', parts = location.pathname.split('/');
+    if (/\.github\.io$/.test(location.hostname) && parts.length > 2 && parts[1]) root = '/' + parts[1] + '/';
+    var base = document.createElement('base');
+    base.href = root;
+    document.head.appendChild(base);
+  }());
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | Happy Chaos</title>
+<meta name="description" content="This page slipped away, like Mr White. Spin the bottle to find your way back to Happy Chaos.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF8EE">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Happy Chaos">
+<meta property="og:title" content="Page not found | Happy Chaos">
+<meta property="og:description" content="This page slipped away, like Mr White.">
+<meta property="og:url" content="https://emadgames.github.io/happychaos/">
+<meta property="og:image" content="https://emadgames.github.io/happychaos/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=nunito:600,800,900&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to the way out</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/app-icon.webp" alt="" width="46" height="46"><span>Happy Chaos</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="games/">How to play</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="lost">
+  <div class="wrap">
+    <div>
+      <h1><small>Error 404</small>This page slipped away.</h1>
+      <p>Mr White strikes again. Whatever was here isn't, or it's very good at bluffing. Let the bottle pick where you go next.</p>
+      <div class="lost__actions">
+        <button class="slab slab--lime slab--lg" type="button" data-lost-spin>Spin the bottle</button>
+        <a class="slab slab--paper slab--lg" href="./">Take me home</a>
+      </div>
+      <p class="lost__live" aria-live="polite" data-lost-live></p>
+    </div>
+    <div class="lost__stage" data-lost>
+      <img class="lost__hat" src="assets/img/mr-white-hat.webp" alt="Mr White, smirking behind his hat card." width="231" height="262">
+      <ul class="lost__ring">
+        <li><a href="./" data-i="0">Home</a></li>
+        <li><a href="games/" data-i="1">How to play</a></li>
+        <li><a href="support/" data-i="2">Support</a></li>
+        <li><a href="privacy/" data-i="3">Privacy</a></li>
+        <li><a href="terms/" data-i="4">Terms</a></li>
+      </ul>
+      <img class="lost__bottle" src="assets/img/bottle.webp" alt="" width="188" height="520" data-lost-bottle>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a class="brand" href="./"><img src="assets/img/app-icon.webp" alt="" width="46" height="46"><span>Happy Chaos</span></a>
+      <p class="foot__maker">Made by Emad, an independent developer.</p>
+      <p class="foot__tag">Coming soon to iPhone and iPad.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="games/">How to play</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+    </nav>
+    <p class="foot__small">This site uses no cookies, analytics or trackers, and the app has no servers of its own.</p>
+    <p class="foot__small">&copy; 2026 Emad. Apple, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var stage = document.querySelector('[data-lost]');
+    var bottle = document.querySelector('[data-lost-bottle]');
+    var links = Array.prototype.slice.call(stage.querySelectorAll('.lost__ring a'));
+    var live = document.querySelector('[data-lost-live]');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var rot = 0, busy = false, last = -1;
+    document.querySelector('[data-lost-spin]').addEventListener('click', function () {
+      if (busy) return;
+      busy = true;
+      links.forEach(function (a) { a.classList.remove('is-picked'); });
+      var k;
+      do { k = Math.floor(Math.random() * links.length); } while (k === last);
+      last = k;
+      var target = k * 72, cur = ((rot % 360) + 360) % 360;
+      rot += 3 * 360 + ((target - cur + 360) % 360);
+      bottle.style.transform = 'translate(-50%, -50%) rotate(' + rot + 'deg)';
+      setTimeout(function () {
+        links[k].classList.add('is-picked');
+        live.textContent = 'The bottle picked ' + links[k].textContent + '. Off you go.';
+        setTimeout(function () { window.location.href = links[k].href; }, reduce ? 600 : 1100);
+      }, reduce ? 50 : 2500);
+    });
+  }());
+</script>
+</body>
+</html>
